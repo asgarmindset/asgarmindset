@@ -8,8 +8,8 @@
 <p><sub>RECRUITER SIGNAL BRIEF · asgarmindset</sub></p>
 <h1>asgarmindset</h1>
 <h2>AI Engineer</h2>
-<p>Building useful softwares and sharing the work in public.</p>
-<p><strong>● Building and sharing work in public</strong></p>
+<p>Applied AI engineering—built and documented in public.</p>
+<p><strong>● Building practical AI software from prototype to production.</strong></p>
 
 <p><a href="https://github.com/asgarmindset">GitHub</a></p>
 </td>
@@ -30,7 +30,7 @@
 </tr>
 </table>
 
-<p><sub>Building useful softwares and sharing the work in public.</sub></p>
+<p><sub>Building practical AI software from prototype to production.</sub></p>
 
 <h2>Proof at a glance</h2>
 
@@ -109,5 +109,3 @@
 </table>
 
 <p align="center"><sub>asgarmindset · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=asgarmindset">GitSkins</a></sub></p>
-- ⚡ Fun fact: ...
--->
