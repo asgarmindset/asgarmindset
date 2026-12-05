@@ -1,8 +1,5 @@
 [README.md](https://github.com/user-attachments/files/35904939/README.md)
-## Hi there 👋
 
-<!--
-**asgarmindset/asgarmindset** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 <div align="center">
 
 <table width="100%">
